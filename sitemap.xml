@@ -73,4 +73,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://sebby.homes/3d-design/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://sebby.homes/3d-design/img/open-kitchen-render.jpg</image:loc></image:image>
+    <image:image><image:loc>https://sebby.homes/3d-design/img/whole-home-render.jpg</image:loc></image:image>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

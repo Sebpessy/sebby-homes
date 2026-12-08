@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- ChatGPT Ads Measurement Pixel (data source sebby.homes) -->
+<script>
+  (function (w, d, s, u) {
+    if (w.oaiq) return;
+    var q = function () { q.q.push(arguments); };
+    q.q = [];
+    w.oaiq = q;
+    var js = d.createElement(s);
+    js.async = true;
+    js.src = u;
+    var f = d.getElementsByTagName(s)[0];
+    f.parentNode.insertBefore(js, f);
+  })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+  // Anonymous visitor id: 32 random bytes kept in this browser, no personal data.
+  // Sent as external_id so Ads Manager can match a visit or lead to its ad click.
+  var sbVid = null;
+  try {
+    sbVid = localStorage.getItem("sb_vid");
+    if (!/^[0-9a-f]{64}$/.test(sbVid || "")) {
+      sbVid = Array.from(crypto.getRandomValues(new Uint8Array(32)), function (b) {
+        return b.toString(16).padStart(2, "0");
+      }).join("");
+      localStorage.setItem("sb_vid", sbVid);
+    }
+  } catch (e) { sbVid = null; }
+  window.sbVid = sbVid;
+  // The pixel reads its click id (oppref) from the query only; an ad URL that ends
+  // in #section gets it appended after the #, so hand it over explicitly.
+  var sbRef = /[#&?]oppref=([^&]+)/.exec(location.hash);
+  var sbInit = { pixelId: "YWz1kEyitvtSHHxhEwzzA8" };
+  if (sbVid) sbInit.user = { external_id_sha256: sbVid };
+  if (sbRef) sbInit.oppref = decodeURIComponent(sbRef[1]);
+  oaiq("init", sbInit);
+  // one page_viewed per load, so an ad click shows in Ads Manager even when the visitor never calls or writes
+  oaiq("measure", "page_viewed", { type: "contents" });
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Design Walkthroughs for Renovations in Dallas–Fort Worth · Sebby Homes</title>
+<meta name="description" content="Walk through a remodel before it is built. Sebby Homes models kitchens and whole-home renovations in 3D so owners in Dallas–Fort Worth can see the layout, light, and finishes first.">
+<link rel="canonical" href="https://sebby.homes/3d-design/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#0B0B0B">
+<meta name="author" content="Sebby Homes">
+<meta name="geo.region" content="US-TX">
+<meta name="geo.placename" content="Dallas–Fort Worth, Texas">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sebby Homes">
+<meta property="og:url" content="https://sebby.homes/3d-design/">
+<meta property="og:title" content="3D Design Walkthroughs · Sebby Homes">
+<meta property="og:description" content="Walk through a remodel before it is built: an open-concept kitchen and a whole-home renovation, modeled in 3D by Sebby Homes.">
+<meta property="og:image" content="https://sebby.homes/3d-design/img/whole-home-render.jpg">
+<meta property="og:image:alt" content="3D rendering of a renovated living room with a fireplace wall, floating shelves, and a ring chandelier">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sebby.homes/3d-design/img/whole-home-render.jpg">
+<link rel="apple-touch-icon" href="../assets/logo.png">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://sebby.homes/3d-design/#page",
+      "url": "https://sebby.homes/3d-design/",
+      "name": "3D design walkthroughs for renovations in Dallas–Fort Worth",
+      "about": { "@id": "https://sebby.homes/#business" },
+      "video": [{ "@id": "https://sebby.homes/3d-design/#kitchen" }, { "@id": "https://sebby.homes/3d-design/#whole-home" }],
+      "isPartOf": { "@type": "WebSite", "@id": "https://sebby.homes/#website", "url": "https://sebby.homes/" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://sebby.homes/3d-design/#kitchen",
+      "name": "Open-concept kitchen remodel: 3D design walkthrough",
+      "description": "A 3D design walkthrough of an open-concept kitchen remodel in Dallas–Fort Worth, shown at night: in through the front door, past the living area, then around the island, the dining table, and the open-shelf bar wall.",
+      "thumbnailUrl": "https://sebby.homes/3d-design/img/open-kitchen-render.jpg",
+      "uploadDate": "2026-12-08T15:00:45-08:00",
+      "duration": "PT1M3S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kOY1nTenjv8",
+      "url": "https://www.youtube.com/watch?v=kOY1nTenjv8",
+      "publisher": { "@id": "https://sebby.homes/#business" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://sebby.homes/3d-design/#whole-home",
+      "name": "Whole-home renovation: 3D design walkthrough",
+      "description": "A five-minute 3D design walkthrough of a whole-home renovation in Dallas–Fort Worth: living room, kitchen, dining, a glass-walled office, bedrooms, and baths.",
+      "thumbnailUrl": "https://sebby.homes/3d-design/img/whole-home-render.jpg",
+      "uploadDate": "2026-12-08T15:03:49-08:00",
+      "duration": "PT5M8S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/dInLMf0wSOs",
+      "url": "https://www.youtube.com/watch?v=dInLMf0wSOs",
+      "publisher": { "@id": "https://sebby.homes/#business" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are these finished homes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Both films are 3D design walkthroughs, made for real Dallas–Fort Worth renovation projects before construction. They show the design the owners reviewed, not photographs of finished rooms. Owner names and addresses are left out on purpose." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a 3D walkthrough settle that drawings do not?",
+          "acceptedAnswer": { "@type": "Answer", "text": "How the rooms feel at eye level: what you see from the front door, how the kitchen opens to the living and dining areas, where light falls at night, and how cabinetry, tile, and fixtures sit together. Those are the decisions that are cheap to change on screen and expensive to change on site." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my project get one?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ask about it in the first conversation. We model the rooms that carry the most decisions, usually the kitchen and the main living spaces, and walk through them with you before the plan is priced and built." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --black:#0B0B0B;
+  --panel:#141311;
+  --gold:#C9A24B;
+  --gold-bright:#E5C76B;
+  --gold-dim:#7A6330;
+  --gold-faint:rgba(201,162,75,.28);
+  --white:#FFFFFF;
+  --muted:#CFCFCF;
+  --muted-dim:#8F8A80;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--muted);font-family:'Inter',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:var(--black)}
+img{display:block;max-width:100%}
+a{color:var(--gold);text-decoration:none}
+.caps{font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.32em;font-weight:500}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+@media(max-width:640px){.wrap{padding:0 16px}}
+.rule{width:38px;height:1px;background:var(--gold);border:0;margin:14px 0 26px}
+.eyebrow{color:var(--gold);font-size:.72rem}
+section{padding:90px 0}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--white);line-height:1.12}
+h1{font-size:clamp(2.3rem,5.4vw,3.6rem)}
+h2{font-size:clamp(1.9rem,4vw,2.7rem)}
+h1 em,h2 em{font-style:normal;color:var(--gold)}
+.lede{max-width:620px;margin-top:20px;color:var(--muted);font-size:1.02rem}
+
+/* nav: compact, the crest stays small so the page opens on the headline */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--gold-faint)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+nav .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+nav .brand img{height:52px;width:auto}
+nav .brand b{font-family:'Cormorant Garamond',serif;color:var(--white);font-weight:600;font-size:1.25rem}
+nav .links{display:flex;gap:26px;align-items:center}
+nav .links a{color:var(--muted);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:color .3s}
+nav .links a:hover{color:var(--gold-bright)}
+nav .links a.cta{border:1px solid var(--gold-dim);color:var(--gold);padding:9px 16px}
+nav .links a.cta:hover{background:var(--gold);color:var(--black)}
+@media(max-width:760px){nav .links a:not(.cta){display:none}nav .brand b{display:none}nav .brand img{height:44px}}
+
+/* intro: copy beside the before / after */
+.intro{padding:56px 0 80px}
+.introGrid{display:grid;grid-template-columns:6fr 5fr;gap:60px;align-items:center}
+@media(max-width:900px){.introGrid{grid-template-columns:1fr;gap:40px}}
+.introGrid .facts{list-style:none;margin-top:28px}
+.introGrid .facts li{position:relative;padding-left:20px;font-size:.92rem;margin-bottom:10px}
+.introGrid .facts li::before{content:"";position:absolute;left:0;top:.66em;width:5px;height:5px;background:var(--gold)}
+.btn{display:inline-block;margin-top:30px;background:var(--gold);color:var(--black);padding:15px 28px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;transition:background .3s}
+.btn:hover{background:var(--gold-bright)}
+.btn.ghost{background:none;border:1px solid var(--gold-dim);color:var(--gold);margin-left:12px}
+.btn.ghost:hover{background:var(--gold);color:var(--black)}
+@media(max-width:480px){.btn.ghost{margin-left:0}}
+
+/* cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--gold-faint);border-radius:8px;padding:30px 26px}
+.card .num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold-dim);line-height:1}
+.card .numRule{width:26px;height:1px;background:var(--gold);margin:12px 0 16px}
+.card h3{font-family:'Montserrat',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--gold-bright);text-transform:uppercase;margin-bottom:12px}
+.card p{font-size:.88rem;color:var(--muted);line-height:1.65}
+
+/* build order */
+.band{background:linear-gradient(180deg,rgba(20,19,17,0) 0%,rgba(20,19,17,.6) 20%,rgba(20,19,17,.6) 80%,rgba(20,19,17,0) 100%)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:48px}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.step .n{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--gold-dim);line-height:1}
+.step h3{font-family:'Montserrat',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.16em;color:var(--gold-bright);text-transform:uppercase;margin-top:10px}
+.step p{font-size:.88rem;margin-top:10px;max-width:340px}
+
+/* faq */
+.faq{max-width:780px}
+.faq details{border-top:1px solid var(--gold-faint);padding:20px 0}
+.faq details:last-child{border-bottom:1px solid var(--gold-faint)}
+.faq summary{cursor:pointer;list-style:none;font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--white);display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-family:'Inter',sans-serif}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{margin-top:12px;font-size:.94rem;max-width:680px}
+
+/* contact form: same fields and endpoint as the homepage */
+.contact{border-top:1px solid var(--gold-faint)}
+.cform{position:relative;margin-top:40px;max-width:680px;border:1px solid var(--gold-faint);background:rgba(18,17,16,.86);padding:38px 36px}
+.cform .csub{font-size:.88rem;color:var(--muted-dim);line-height:1.6;max-width:500px}
+.cform form{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.cform .full{grid-column:1/-1}
+.cform .cstep{grid-column:1/-1}
+.cform .cstep[hidden],.cform .cpick{display:none}
+.cform .cstepno{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-dim)}
+.cform .cq{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.55rem;line-height:1.2;color:var(--white);margin:8px 0 18px}
+.cform .cchips{display:grid;gap:10px}
+.cform .cchip{background:#0B0B0B;border:1px solid #2c2a26;color:var(--white);padding:15px 16px;font-family:'Inter',sans-serif;font-size:.95rem;text-align:left;cursor:pointer;border-radius:0;transition:border-color .3s}
+.cform .cchip:hover,.cform .cchip.on{border-color:var(--gold)}
+.cform .cfields{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+.cform .cstep .csubmit{width:100%;margin-top:20px}
+.cform .cback{background:none;border:0;padding:0;margin-top:18px;color:var(--muted-dim);font-family:'Inter',sans-serif;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.cform .cback:hover{color:var(--gold)}
+@media(max-width:640px){.cform .cfields{grid-template-columns:1fr}}
+.cform label{display:block;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-dim);margin-bottom:8px}
+.cform input,.cform select,.cform textarea{background:#0B0B0B;border:1px solid #2c2a26;color:var(--white);padding:13px 14px;font-family:'Inter',sans-serif;font-size:.92rem;width:100%;outline:none;border-radius:0;-webkit-appearance:none;appearance:none;transition:border-color .3s}
+.cform select{background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 19px) calc(50% + 1px),calc(100% - 13px) calc(50% + 1px);background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:38px;cursor:pointer}
+.cform select option{background:#0B0B0B;color:var(--white)}
+.cform textarea{resize:vertical;min-height:120px;line-height:1.6}
+.cform input:focus,.cform select:focus,.cform textarea:focus{border-color:var(--gold)}
+.cform input::placeholder,.cform textarea::placeholder{color:#5d5952}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cform .csubmit{margin-top:6px;background:var(--gold);color:var(--black);border:0;padding:15px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;transition:background .3s}
+.cform .csubmit:hover{background:var(--gold-bright)}
+.cform .csubmit:disabled{opacity:.5;cursor:wait}
+.cform .cfine{grid-column:1/-1;font-size:.7rem;color:var(--muted-dim);line-height:1.6}
+.cmsg{margin-top:20px;font-size:.88rem;line-height:1.7;display:none}
+.cmsg.ok{display:block;color:var(--gold-bright)}
+.cmsg.err{display:block;color:#d27a6a}
+@media(max-width:640px){.cform{padding:28px 20px}.cform form{grid-template-columns:1fr}}
+
+.more{border-top:1px solid var(--gold-faint);padding:60px 0}
+.moreRow{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.moreRow a{border:1px solid var(--gold-dim);color:var(--gold);padding:13px 22px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;transition:all .3s}
+.moreRow a:hover{background:var(--gold);color:var(--black)}
+
+.bbbFoot{display:inline-flex;align-items:center;background:#fff;border-radius:6px;padding:4px 6px;line-height:0}
+.bbbFoot a{display:block;width:200px;height:90px;overflow:hidden}
+.bbbFoot img{display:block;width:400px;height:90px;max-width:none}
+.bbbFoot a:hover img{margin-left:-200px}
+footer{border-top:1px solid rgba(201,162,75,.18);padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer span{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted-dim)}
+footer span.gold{color:var(--gold-dim)}
+
+/* walkthrough films: a still and a play button until tapped, then the YouTube player (no-cookie) loads in place */
+.walk{display:grid;grid-template-columns:3fr 2fr;gap:56px;align-items:center;margin-top:56px}
+.walk.flip{grid-template-columns:2fr 3fr}
+.walk.flip .film{order:2}
+@media(max-width:900px){.walk,.walk.flip{grid-template-columns:1fr;gap:28px}.walk.flip .film{order:0}}
+.film{margin:0;min-width:0}
+.yt{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--gold-dim);background:var(--panel);box-shadow:0 30px 70px rgba(0,0,0,.5);cursor:pointer;padding:0;font:inherit;color:inherit}
+.yt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.yt:hover img{transform:scale(1.03)}
+.yt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,0) 55%,rgba(11,11,11,.7) 100%)}
+.yt .play{position:absolute;top:50%;left:50%;z-index:1;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;border:1px solid var(--gold);background:rgba(11,11,11,.72);transition:background .3s}
+.yt .play::before{content:"";position:absolute;top:50%;left:50%;margin:-11px 0 0 -6px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--gold-bright)}
+.yt:hover .play,.yt:focus-visible .play{background:var(--gold)}
+.yt:hover .play::before,.yt:focus-visible .play::before{border-left-color:var(--black)}
+.yt:focus-visible{outline:1px solid var(--gold-bright);outline-offset:3px}
+.yt .len{position:absolute;right:14px;bottom:12px;z-index:1;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--white)}
+.yt.on{cursor:auto}.yt.on::after{display:none}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.film figcaption{font-size:.84rem;color:var(--muted-dim);margin-top:12px}
+.walk h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(1.6rem,3vw,2.1rem);color:var(--white);line-height:1.15}
+.walk h3 em{font-style:normal;color:var(--gold)}
+.walk .tag{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.walk p{font-size:.95rem;margin-top:14px;max-width:460px}
+.walk ul{list-style:none;margin-top:18px}
+.walk li{position:relative;padding-left:20px;font-size:.9rem;margin-bottom:8px}
+.walk li::before{content:"";position:absolute;left:0;top:.66em;width:5px;height:5px;background:var(--gold)}
+.intro{padding:56px 0 30px}
+.intro .facts{list-style:none;margin-top:28px;max-width:640px}
+.intro .facts li{position:relative;padding-left:20px;font-size:.92rem;margin-bottom:10px}
+.intro .facts li::before{content:"";position:absolute;left:0;top:.66em;width:5px;height:5px;background:var(--gold)}
+.note{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted-dim);font-size:1.05rem;margin-top:26px;max-width:640px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../">
+      <img src="../assets/logo.png" alt="Sebby Homes crest">
+      <b>Sebby Homes</b>
+    </a>
+    <div class="links">
+      <a href="../#renovation">Renovation</a>
+      <a href="../#proof">Portfolio</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="cta">Start a Conversation</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section class="intro">
+  <div class="wrap">
+    <div class="eyebrow caps">Design in 3D</div>
+    <hr class="rule">
+    <h1>Walk through it <em>before it is built.</em></h1>
+    <p class="lede">Before a wall comes down, Sebby Homes models the rooms in 3D and walks
+    you through them: the layout, the sightlines, the light at night, and every finish in
+    place. Changes are made on screen, where they cost nothing, instead of on site.</p>
+    <ul class="facts">
+      <li>Layout, cabinetry, lighting, tile, and fixtures shown together at eye level</li>
+      <li>Day and night lighting, so the evening mood is decided before the electrician arrives</li>
+      <li>The design you approve on screen is the one that gets priced and built</li>
+    </ul>
+    <p class="note">The two films below are design walkthroughs made for real Dallas–Fort Worth
+    renovations, before construction. Owner names and addresses are left out.</p>
+  </div>
+</section>
+
+<section class="band" id="walkthroughs">
+  <div class="wrap">
+    <div class="walk">
+      <figure class="film">
+        <button class="yt" type="button" data-yt="kOY1nTenjv8" aria-label="Play the open-concept kitchen 3D walkthrough, 1 minute">
+          <img src="img/open-kitchen-render.jpg" width="1280" height="720"
+               alt="3D rendering at night of an open-concept kitchen: an island with woven stools, an open-shelf bar wall, a wood range hood, and a woven chandelier over the dining table">
+          <span class="play" aria-hidden="true"></span>
+          <span class="len" aria-hidden="true">1:03</span>
+        </button>
+        <figcaption>3D design rendering · Dallas–Fort Worth</figcaption>
+      </figure>
+      <div>
+        <div class="tag">Kitchen remodel</div>
+        <h3>An open-concept kitchen, <em>at night.</em></h3>
+        <p>In through the front door, past the living area, and around the kitchen the way
+        you would actually use it. Rendered at night, so the under-cabinet light, the island
+        glow, and the pendants could be judged before they were wired.</p>
+        <ul>
+          <li>Island with counter seating and a lit base</li>
+          <li>Open-shelf bar wall with a wine fridge</li>
+          <li>Kitchen, dining, and living read as one room</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="walk flip">
+      <figure class="film">
+        <button class="yt" type="button" data-yt="dInLMf0wSOs" aria-label="Play the whole-home renovation 3D walkthrough, 5 minutes">
+          <img src="img/whole-home-render.jpg" width="1280" height="720" loading="lazy"
+               alt="3D rendering of a renovated living room: a navy fireplace wall with a TV, floating shelves, a ring chandelier, and four armchairs">
+          <span class="play" aria-hidden="true"></span>
+          <span class="len" aria-hidden="true">5:08</span>
+        </button>
+        <figcaption>3D design rendering · Dallas–Fort Worth</figcaption>
+      </figure>
+      <div>
+        <div class="tag">Whole-home remodel</div>
+        <h3>A whole house, <em>room by room.</em></h3>
+        <p>Five minutes through a full renovation: the living room, the kitchen and dining,
+        a glass-walled office, then the bedrooms and baths. One design language, carried
+        through every room, and every finish choice seen beside its neighbors.</p>
+        <ul>
+          <li>Navy cabinetry, marble, and brass carried through the house</li>
+          <li>Glass-walled office that opens to the living space</li>
+          <li>Primary bath with a walk-in shower and a freestanding tub</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow caps">What it settles</div>
+    <hr class="rule">
+    <h2>Decisions made on screen, <em>not on site.</em></h2>
+    <div class="grid4">
+      <div class="card"><div class="num">01</div><div class="numRule"></div>
+        <h3>Layout</h3>
+        <p>Which walls come out, where the island lands, and how the rooms open to each other.</p></div>
+      <div class="card"><div class="num">02</div><div class="numRule"></div>
+        <h3>Sightlines</h3>
+        <p>What you see from the front door, the sofa, and the sink, checked at eye level.</p></div>
+      <div class="card"><div class="num">03</div><div class="numRule"></div>
+        <h3>Light</h3>
+        <p>Pendants, sconces, and under-cabinet light placed and seen at night, before wiring.</p></div>
+      <div class="card"><div class="num">04</div><div class="numRule"></div>
+        <h3>Finishes</h3>
+        <p>Cabinet color, stone, tile, and hardware judged together, not one sample at a time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="eyebrow caps">How it works</div>
+    <hr class="rule">
+    <h2>From a walk of the house <em>to a walk through the design.</em></h2>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Measure</h3>
+        <p>Seb walks the house with you and the existing rooms are measured and drawn.</p></div>
+      <div class="step"><div class="n">02</div><h3>Model</h3>
+        <p>The new layout, cabinetry, lighting, and finishes are built in 3D, room by room.</p></div>
+      <div class="step"><div class="n">03</div><h3>Walk &amp; refine</h3>
+        <p>We walk through it together, change what needs changing, then price and build what you saw.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow caps">Questions</div>
+    <hr class="rule">
+    <h2>About <em>the walkthroughs.</em></h2>
+    <div class="faq" style="margin-top:36px">
+      <details open>
+        <summary>Are these finished homes?</summary>
+        <p>No. Both films are 3D design walkthroughs, made for real Dallas–Fort Worth renovation projects before construction. They show the design the owners reviewed, not photographs of finished rooms. Owner names and addresses are left out on purpose.</p>
+      </details>
+      <details>
+        <summary>What does a 3D walkthrough settle that drawings do not?</summary>
+        <p>How the rooms feel at eye level: what you see from the front door, how the kitchen opens to the living and dining areas, where light falls at night, and how cabinetry, tile, and fixtures sit together. Those are the decisions that are cheap to change on screen and expensive to change on site.</p>
+      </details>
+      <details>
+        <summary>Can my project get one?</summary>
+        <p>Ask about it in the first conversation. We model the rooms that carry the most decisions, usually the kitchen and the main living spaces, and walk through them with you before the plan is priced and built.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <div class="eyebrow caps">More from Sebby Homes</div>
+    <div class="moreRow">
+      <a href="../kitchen-remodel/">Kitchen Remodels</a>
+      <a href="../bathroom-remodel/">Bathroom Remodels</a>
+      <a href="../farmhouse-818220/">A farmhouse in 3D</a>
+      <a href="../#renovation">All renovation</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow caps">Next Step</div>
+    <hr class="rule">
+    <h2>See your rooms <em>before they are built.</em></h2>
+    <div class="cform">
+      <div class="csub">Three quick questions. Seb reads every message and replies
+      personally, usually within one business day.</div>
+      <form id="cform" novalidate>
+        <div class="cstep">
+          <div class="cstepno">1 of 3</div>
+          <div class="cq">What are you planning?</div>
+          <div class="cchips" data-for="ctype">
+            <button type="button" class="cchip">Kitchen remodel</button>
+            <button type="button" class="cchip">Whole-home remodel</button>
+            <button type="button" class="cchip">New custom home</button>
+            <button type="button" class="cchip">Not sure yet</button>
+          </div>
+        </div>
+        <div class="cstep" hidden>
+          <div class="cstepno">2 of 3</div>
+          <div class="cq">When would you like to start?</div>
+          <div class="cchips" data-for="ctimeline">
+            <button type="button" class="cchip">Ready to start</button>
+            <button type="button" class="cchip">Within 6 months</button>
+            <button type="button" class="cchip">6 to 12 months</button>
+            <button type="button" class="cchip">Exploring</button>
+          </div>
+          <button type="button" class="cback">Back</button>
+        </div>
+        <div class="cstep" hidden>
+          <div class="cstepno">3 of 3</div>
+          <div class="cq">Where should Seb reach you?</div>
+          <div class="cfields">
+            <div class="full">
+              <label for="cname">Full name</label>
+              <input type="text" id="cname" name="name" autocomplete="name" required maxlength="80" placeholder="Your name">
+            </div>
+            <div>
+              <label for="cphone">Phone</label>
+              <input type="tel" id="cphone" name="phone" autocomplete="tel" maxlength="40" placeholder="469-000-0000">
+            </div>
+            <div>
+              <label for="cemail">Email</label>
+              <input type="email" id="cemail" name="email" autocomplete="email" maxlength="120" placeholder="you@example.com">
+            </div>
+          </div>
+          <button class="csubmit" id="csubmit" type="submit">Start the Conversation</button>
+          <button type="button" class="cback">Back</button>
+        </div>
+        <div class="cpick" aria-hidden="true">
+          <select id="ctype" name="projectType">
+            <option selected>Kitchen remodel</option>
+            <option>Whole-home remodel</option>
+            <option>New custom home</option>
+            <option>Not sure yet</option>
+          </select>
+          <select id="ctimeline" name="timeline">
+            <option>Ready to start</option>
+            <option>Within 6 months</option>
+            <option>6 to 12 months</option>
+            <option>Exploring</option>
+          </select>
+          <input type="hidden" id="clocation" name="location" value="">
+          <input type="hidden" id="cmessage" name="message" value="">
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="cwebsite">Website</label>
+          <input type="text" id="cwebsite" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="cfine">Prefer to talk now? Call <a href="tel:+14699963789">469-996-3789</a>
+        or email <a href="mailto:seb@sebby.homes">seb@sebby.homes</a>.</div>
+      </form>
+      <div class="cmsg" id="cmsg" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Building Excellence · Creating Legacy</span>
+    <span class="bbbFoot"><a href="https://www.bbb.org/us/tx/plano/profile/custom-home-builder/sebby-homes-0875-91355398/#sealclick" id="bbblink" class="ruhzbul" target="_blank" rel="nofollow"><img src="https://seal-dallas.bbb.org/logo/ruhzbul/bbb-91355398.png" style="border: 0;" alt="Sebby Homes BBB Business Review" /></a></span>
+    <span><a href="../">sebby.homes</a> &nbsp;·&nbsp; <span class="gold">© Sebby Homes · Dallas–Fort Worth</span></span>
+  </div>
+</footer>
+
+<script>
+/* ---------- contact form: same endpoint, lead id and pixel event as the homepage ---------- */
+const API = 'https://api.sebby.homes';
+const cform = document.getElementById('cform'),
+      cmsg = document.getElementById('cmsg'),
+      csubmit = document.getElementById('csubmit');
+const qs = new URLSearchParams(location.search);
+// A lead says where it came from; with no tags it still says it came from this page.
+const leadSource = [qs.get('utm_source'), qs.get('utm_campaign')].filter(Boolean).join(' / ') || '3d-design page';
+const sha256 = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))]
+  .map(b => b.toString(16).padStart(2, '0')).join('');
+const pixelCookie = name => {
+  const c = document.cookie.split('; ').find(p => p.startsWith(name + '='));
+  try { return c ? decodeURIComponent(c.slice(name.length + 1)) : ''; } catch (e) { return ''; }
+};
+const measureLead = async (leadId, email, phone) => {
+  let digits = phone.replace(/\D/g, '').replace(/^0+/, '');
+  if (digits.length === 10) digits = '1' + digits;
+  const user = {country: 'US'};
+  // a later init replaces the user, so carry the visitor id into the lead
+  if (window.sbVid) user.external_id_sha256 = window.sbVid;
+  if (email) user.email_sha256 = await sha256(email.trim().toLowerCase());
+  if (digits) user.phone_number_sha256 = await sha256(digits);
+  oaiq('init', {user});
+  oaiq('measure', 'lead_created', {type: 'customer_action'}, {event_id: leadId});
+};
+cform.addEventListener('submit', async e => {
+  e.preventDefault();
+  const val = id => document.getElementById(id).value.trim();
+  const name = val('cname'), email = val('cemail'), phone = val('cphone');
+  const err = name.length < 2 ? 'Please enter your full name.'
+    : !email && !phone ? 'Please leave an email or a phone number so Seb can reach you.'
+    : email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? 'Please check your email address.'
+    : phone && phone.replace(/\D/g, '').length < 10 ? 'Please check your phone number.'
+    : '';
+  if (err) {
+    cmsg.className = 'cmsg err';
+    cmsg.textContent = err;
+    return;
+  }
+  csubmit.disabled = true;
+  const leadId = 'lead_' + (crypto.randomUUID ? crypto.randomUUID() : Date.now() + '_' + Math.random().toString(36).slice(2));
+  try {
+    const r = await fetch(API + '/contact', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        name, email,
+        phone,
+        location: val('clocation'),
+        projectType: val('ctype'),
+        timeline: val('ctimeline'),
+        message: val('cmessage'),
+        source: leadSource,
+        leadId,
+        oppref: pixelCookie('__oppref'),
+        obref: pixelCookie('__obref'),
+        website: val('cwebsite')
+      })
+    });
+    const j = await r.json();
+    if (j.ok) {
+      measureLead(leadId, email, phone).catch(() => {});
+      cform.style.display = 'none';
+      cmsg.className = 'cmsg ok';
+      cmsg.textContent = 'Thank you, ' + name.split(' ')[0] + '. Your message is with Seb' +
+        (email ? ', and a copy is on its way to ' + email + '.' : '.') +
+        ' You will hear back within one business day.';
+    } else if (r.status === 429) {
+      cmsg.className = 'cmsg err';
+      cmsg.textContent = 'We already have a message from you. Give us a few minutes, or call 469-996-3789.';
+    } else { throw new Error(j.error || 'failed'); }
+  } catch (err) {
+    cmsg.className = 'cmsg err';
+    cmsg.textContent = 'Something went wrong sending your message. Please try again, or email seb@sebby.homes.';
+  }
+  csubmit.disabled = false;
+});
+
+/* ---------- walkthrough films: nothing loads from YouTube until a film is tapped; then the
+   privacy-enhanced (no-cookie) player replaces the still and starts playing ---------- */
+document.querySelectorAll('.yt').forEach(b => b.addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+  f.title = b.getAttribute('aria-label').replace(/^Play the /, '');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  const box = document.createElement('div');
+  box.className = 'yt on';
+  box.appendChild(f);
+  b.replaceWith(box);
+}));
+</script>
+<script>
+/* ---------- phone tap: a tap on any tel: link counts once per visit. Ads Manager only builds conversions
+   on standard events, so it is sent as appointment_scheduled and reported there as the "Phone tap" conversion. ---------- */
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href^="tel:"]');
+  if (!a || !window.oaiq) return;
+  try { if (sessionStorage.getItem('sh_phone_tap')) return; sessionStorage.setItem('sh_phone_tap', '1'); } catch (err) {}
+  const id = 'tap_' + (crypto.randomUUID ? crypto.randomUUID() : Date.now() + '_' + Math.random().toString(36).slice(2));
+  oaiq('measure', 'appointment_scheduled', {type: 'customer_action'}, {event_id: id});
+});
+</script>
+<script type="text/javascript" src="https://seal-dallas.bbb.org/inc/legacy.js"></script>
+<script>
+/* ---------- contact form steps: one question at a time. The chips fill the hidden selects,
+   so the submit handler reads the same ids as before. ---------- */
+(() => {
+  const steps = [...cform.querySelectorAll('.cstep')];
+  const go = n => {
+    steps.forEach((s, i) => { s.hidden = i !== n; });
+    cform.closest('.cform').scrollIntoView({block: 'nearest', behavior: 'smooth'});
+  };
+  cform.querySelectorAll('.cchips').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('.cchip');
+    if (!b) return;
+    document.getElementById(g.dataset.for).value = b.textContent;
+    g.querySelectorAll('.cchip').forEach(c => c.classList.toggle('on', c === b));
+    go(steps.indexOf(g.closest('.cstep')) + 1);
+  }));
+  cform.querySelectorAll('.cback').forEach(b =>
+    b.addEventListener('click', () => go(steps.indexOf(b.closest('.cstep')) - 1)));
+  document.querySelectorAll('a[data-project]').forEach(a => a.addEventListener('click', () => {
+    const chip = [...cform.querySelectorAll('[data-for="ctype"] .cchip')].find(c => c.textContent === a.dataset.project);
+    if (chip) chip.click();
+  }));
+})();
+</script>
+</body>
+</html>
