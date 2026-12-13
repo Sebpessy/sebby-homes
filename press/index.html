@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- ChatGPT Ads Measurement Pixel (data source sebby.homes) -->
+<script>
+  (function (w, d, s, u) {
+    if (w.oaiq) return;
+    var q = function () { q.q.push(arguments); };
+    q.q = [];
+    w.oaiq = q;
+    var js = d.createElement(s);
+    js.async = true;
+    js.src = u;
+    var f = d.getElementsByTagName(s)[0];
+    f.parentNode.insertBefore(js, f);
+  })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+  // Anonymous visitor id: 32 random bytes kept in this browser, no personal data.
+  // Sent as external_id so Ads Manager can match a visit or lead to its ad click.
+  var sbVid = null;
+  try {
+    sbVid = localStorage.getItem("sb_vid");
+    if (!/^[0-9a-f]{64}$/.test(sbVid || "")) {
+      sbVid = Array.from(crypto.getRandomValues(new Uint8Array(32)), function (b) {
+        return b.toString(16).padStart(2, "0");
+      }).join("");
+      localStorage.setItem("sb_vid", sbVid);
+    }
+  } catch (e) { sbVid = null; }
+  window.sbVid = sbVid;
+  // The pixel reads its click id (oppref) from the query only; an ad URL that ends
+  // in #section gets it appended after the #, so hand it over explicitly.
+  var sbRef = /[#&?]oppref=([^&]+)/.exec(location.hash);
+  var sbInit = { pixelId: "YWz1kEyitvtSHHxhEwzzA8" };
+  if (sbVid) sbInit.user = { external_id_sha256: sbVid };
+  if (sbRef) sbInit.oppref = decodeURIComponent(sbRef[1]);
+  oaiq("init", sbInit);
+  // one page_viewed per load, so an ad click shows in Ads Manager even when the visitor never calls or writes
+  oaiq("measure", "page_viewed", { type: "contents" });
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Press &amp; Media Kit · Sebby Homes · Dallas–Fort Worth</title>
+<meta name="description" content="Sebby Homes media kit: company facts, founder bio, brands, featured residences, logos and photos, and press contact for the Dallas–Fort Worth luxury builder.">
+<link rel="canonical" href="https://sebby.homes/press/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0B0B0B">
+<meta name="author" content="Sebby Homes">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sebby Homes">
+<meta property="og:url" content="https://sebby.homes/press/">
+<meta property="og:title" content="Sebby Homes · Press &amp; Media Kit">
+<meta property="og:description" content="Facts, founder bio, featured residences, logos and photos for press and partners.">
+<meta property="og:image" content="https://sebby.homes/assets/photos/kenwell_03.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sebby.homes/assets/photos/kenwell_03.jpg">
+<link rel="apple-touch-icon" href="../assets/logo.png">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","@id":"https://sebby.homes/press/","name":"Sebby Homes Press & Media Kit","url":"https://sebby.homes/press/","about":{"@id":"https://sebby.homes/#business"},"publisher":{"@type":"GeneralContractor","@id":"https://sebby.homes/#business","name":"Sebby Homes","url":"https://sebby.homes/","telephone":"+1-469-996-3789","email":"seb@sebby.homes"}}
+</script>
+<style>
+:root{
+  --black:#0B0B0B;
+  --panel:#141311;
+  --gold:#C9A24B;
+  --gold-bright:#E5C76B;
+  --gold-dim:#7A6330;
+  --gold-faint:rgba(201,162,75,.28);
+  --white:#FFFFFF;
+  --muted:#CFCFCF;
+  --muted-dim:#8F8A80;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--muted);font-family:'Inter',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:var(--black)}
+img{display:block;max-width:100%}
+a{color:var(--gold);text-decoration:none}
+.caps{font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:.32em;font-weight:500}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+@media(max-width:640px){.wrap{padding:0 16px}}
+.rule{width:38px;height:1px;background:var(--gold);border:0;margin:14px 0 26px}
+.eyebrow{color:var(--gold);font-size:.72rem}
+section{padding:90px 0}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--white);line-height:1.12}
+h1{font-size:clamp(2.3rem,5.4vw,3.6rem)}
+h2{font-size:clamp(1.9rem,4vw,2.7rem)}
+h1 em,h2 em{font-style:normal;color:var(--gold)}
+.lede{max-width:620px;margin-top:20px;color:var(--muted);font-size:1.02rem}
+
+/* nav: compact, the crest stays small so the page opens on the headline */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--gold-faint)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+nav .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+nav .brand img{height:52px;width:auto}
+nav .brand b{font-family:'Cormorant Garamond',serif;color:var(--white);font-weight:600;font-size:1.25rem}
+nav .links{display:flex;gap:26px;align-items:center}
+nav .links a{color:var(--muted);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:color .3s}
+nav .links a:hover{color:var(--gold-bright)}
+nav .links a.cta{border:1px solid var(--gold-dim);color:var(--gold);padding:9px 16px}
+nav .links a.cta:hover{background:var(--gold);color:var(--black)}
+@media(max-width:760px){nav .links a:not(.cta){display:none}nav .brand b{display:none}nav .brand img{height:44px}}
+
+
+.hero{padding:64px 0 40px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+@media(max-width:900px){.facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.fact{background:var(--panel);border:1px solid var(--gold-faint);border-radius:8px;padding:24px}
+.fact b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--gold-bright);line-height:1.1;font-weight:600}
+.fact span{font-size:.8rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:4fr 7fr;gap:56px;align-items:center}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:32px}}
+.two img{border:1px solid var(--gold-dim);width:100%;max-width:380px}
+.two p{margin-top:16px;max-width:640px}
+.quote{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:1.5rem;margin-top:22px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--gold-faint);border-radius:8px;padding:28px 26px}
+.card h3{font-family:'Montserrat',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--gold-bright);text-transform:uppercase;margin-bottom:10px}
+.card p{font-size:.9rem}
+.card a.lnk{display:inline-block;margin-top:14px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+.proj{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+@media(max-width:900px){.proj{grid-template-columns:1fr}}
+.proj figure{margin:0}
+.proj img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--gold-dim)}
+.proj h3{font-family:'Montserrat',sans-serif;font-size:.9rem;font-weight:700;color:var(--white);margin-top:14px}
+.proj .s{font-size:.82rem;color:var(--muted-dim)}
+.proj p{font-size:.86rem;margin-top:6px}
+.assets{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+@media(max-width:900px){.assets{grid-template-columns:repeat(2,1fr)}}
+.asset{background:var(--panel);border:1px solid var(--gold-faint);border-radius:8px;overflow:hidden}
+.asset img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.asset.logo img{object-fit:contain;background:#000;padding:18px}
+.asset a{display:block;padding:12px 14px;font-size:.66rem;letter-spacing:.18em;text-transform:uppercase}
+.contactBox{border:1px solid var(--gold-faint);background:var(--panel);padding:34px;max-width:620px;margin-top:32px}
+.contactBox p{margin-top:6px}
+.btn{display:inline-block;margin-top:22px;background:var(--gold);color:var(--black);padding:14px 26px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase}
+.btn:hover{background:var(--gold-bright)}
+.note{font-size:.8rem;color:var(--muted-dim);margin-top:18px}
+.bbbFoot{display:inline-flex;align-items:center;background:#fff;border-radius:6px;padding:4px 6px;line-height:0}
+.bbbFoot a{display:block;width:200px;height:90px;overflow:hidden}
+.bbbFoot img{display:block;width:400px;height:90px;max-width:none}
+.bbbFoot a:hover img{margin-left:-200px}
+footer{border-top:1px solid rgba(201,162,75,.18);padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer span{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted-dim)}
+footer span.gold{color:var(--gold-dim)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/logo.png" alt="Sebby Homes crest"><b>Sebby Homes</b></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#brands">Brands</a>
+      <a href="#projects">Projects</a>
+      <a href="#assets">Downloads</a>
+      <a href="#contact" class="cta">Press Contact</a>
+    </div>
+  </div>
+</nav>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow caps">Press &amp; Media Kit</div>
+    <hr class="rule">
+    <h1>Sebby Homes, <em>at a glance.</em></h1>
+    <p class="lede">A design-led luxury builder serving Dallas–Fort Worth. Sebby Homes designs and
+    delivers contemporary custom residences and renovates luxury homes, with one builder of record
+    from the first drawing to the final walkthrough.</p>
+    <div class="facts">
+      <div class="fact"><b>2021</b><span>Founded in Dallas–Fort Worth</span></div>
+      <div class="fact"><b>A+</b><span>BBB Accredited Business</span></div>
+      <div class="fact"><b>14–24 mo</b><span>Typical custom home, design to handover</span></div>
+      <div class="fact"><b>3 brands</b><span>Homes · Pools · Windows</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="band">
+  <div class="wrap two">
+    <img src="../assets/seb_portrait.jpg" alt="Seb Pessy, founder of Sebby Homes" loading="lazy">
+    <div>
+      <div class="eyebrow caps">Founder</div>
+      <hr class="rule">
+      <h2>Seb Pessy</h2>
+      <p>Seb came to the United States with a construction background from Europe and North Africa:
+      concrete, block and brick. He built his name in Dallas–Fort Worth through remodeling, years of
+      opening walls in other people's homes, before moving into ground-up custom building.</p>
+      <p>That remodeling past shapes how Sebby builds today: the envelope, water management and
+      mechanical systems are designed before ground is broken, and every finish is held to the same
+      standard whether the job is a new home or a renovation.</p>
+      <div class="quote">"I build for the part you can't see."</div>
+    </div>
+  </div>
+</section>
+
+<section id="brands">
+  <div class="wrap">
+    <div class="eyebrow caps">Brands</div>
+    <hr class="rule">
+    <h2>One team, <em>three disciplines.</em></h2>
+    <div class="cards">
+      <div class="card"><h3>Sebby Homes</h3><p>Contemporary custom homes and luxury renovations: kitchens,
+      primary suites, additions, whole-home remodels, wine rooms and outdoor living.</p>
+      <a class="lnk" href="https://sebby.homes/">sebby.homes</a></div>
+      <div class="card"><h3>Sebby Pools</h3><p>Custom luxury pools and pool remodels across DFW, with the
+      structural shell, hydraulics and automation engineered before the dig.</p>
+      <a class="lnk" href="https://sebbypools.com/">sebbypools.com</a></div>
+      <div class="card"><h3>Sebby Windows</h3><p>Window replacement measured by the owner, priced per opening
+      in writing, and installed with sill pans and proper flashing. Financing on approved credit.</p>
+      <a class="lnk" href="https://sebbywindows.com/">sebbywindows.com</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="band">
+  <div class="wrap">
+    <div class="eyebrow caps">Featured Residences</div>
+    <hr class="rule">
+    <h2>Homes <em>already delivered.</em></h2>
+    <div class="proj">
+      <figure><img src="../assets/photos/kenwell_03.jpg" alt="Contemporary residence living space, Dallas" loading="lazy">
+        <h3>Contemporary Residence</h3><div class="s">Dallas, TX · ~4,100 SF · 2025</div>
+        <p>Stucco-and-brick exterior, floor-to-ceiling aluminum windows, Sub-Zero / Wolf kitchen.</p></figure>
+      <figure><img src="../assets/photos/edgefield_00.jpg" alt="Modern transitional residence exterior, Fort Worth" loading="lazy">
+        <h3>Modern Transitional Residence</h3><div class="s">Fort Worth, TX · 5,011 SF · 2026</div>
+        <p>Steel-framed window walls, white-oak floors, stone waterfall island, theater and wet bar.</p></figure>
+      <figure><img src="../assets/photos/belmont_00.jpg" alt="Knox–Henderson residence exterior, Dallas" loading="lazy">
+        <h3>Knox–Henderson Residence</h3><div class="s">Dallas, TX · 2,500 SF · New build</div>
+        <p>Contemporary architecture with clean lines, steps from the Katy Trail.</p></figure>
+    </div>
+    <p class="note">Residences built in partnership with Different Properties LLC.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow caps">What Sets Sebby Apart</div>
+    <hr class="rule">
+    <h2>The story <em>in four lines.</em></h2>
+    <div class="cards" style="grid-template-columns:repeat(2,1fr)">
+      <div class="card"><h3>Single accountability</h3><p>One builder of record, one schedule, one point of contact through delivery and warranty.</p></div>
+      <div class="card"><h3>Built for the invisible</h3><p>Tight envelope, water management and mechanical design come first. The finishes are the easy part.</p></div>
+      <div class="card"><h3>Designed in 3D first</h3><p>Plans and renovations are modeled and walked through with the owner before construction or demolition starts.</p></div>
+      <div class="card"><h3>Radical transparency</h3><p>Every build runs on a private client portal: live schedule, weekly photo updates, and every decision in writing.</p></div>
+    </div>
+    <p class="note">Service area: Dallas, Fort Worth, Highland Park, University Park, Preston Hollow, Uptown, Knox–Henderson, Plano, Frisco, Southlake and Westlake.</p>
+  </div>
+</section>
+
+<section id="assets" class="band">
+  <div class="wrap">
+    <div class="eyebrow caps">Downloads</div>
+    <hr class="rule">
+    <h2>Logos &amp; <em>photography.</em></h2>
+    <p class="lede">Free to use for editorial coverage of Sebby Homes, with credit to "Sebby Homes".
+    Please don't alter the crest. For full-resolution galleries, contact us.</p>
+    <div class="assets">
+      <div class="asset logo"><img src="../assets/logo.png" alt="Sebby Homes crest" loading="lazy"><a href="../assets/logo.png" download>Crest logo · PNG</a></div>
+      <div class="asset"><img src="../assets/seb_portrait.jpg" alt="Seb Pessy portrait" loading="lazy"><a href="../assets/seb_portrait.jpg" download>Founder portrait</a></div>
+      <div class="asset"><img src="../assets/photos/kenwell_03.jpg" alt="Double-height living space" loading="lazy"><a href="../assets/photos/kenwell_03.jpg" download>Interior · Dallas</a></div>
+      <div class="asset"><img src="../assets/photos/edgefield_10.jpg" alt="Kitchen with stone island and white oak cabinetry" loading="lazy"><a href="../assets/photos/edgefield_10.jpg" download>Kitchen · Fort Worth</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow caps">Press Contact</div>
+    <hr class="rule">
+    <h2>Interviews, features <em>&amp; site visits.</em></h2>
+    <div class="contactBox">
+      <p><b style="color:var(--white)">Seb Pessy</b>, Founder</p>
+      <p>Email: <a href="mailto:seb@sebby.homes">seb@sebby.homes</a></p>
+      <p>Phone: <a href="tel:+14699963789">469-996-3789</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/sebbyhomes/" rel="noopener">@sebbyhomes</a></p>
+      <a class="btn" href="mailto:seb@sebby.homes?subject=Press%20inquiry">Email a press inquiry</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Building Excellence · Creating Legacy</span>
+    <span class="bbbFoot"><a href="https://www.bbb.org/us/tx/plano/profile/custom-home-builder/sebby-homes-0875-91355398/#sealclick" id="bbblink" class="ruhzbul" target="_blank" rel="nofollow"><img src="https://seal-dallas.bbb.org/logo/ruhzbul/bbb-91355398.png" style="border: 0;" alt="Sebby Homes BBB Business Review" /></a></span>
+    <span><a href="../">sebby.homes</a> &nbsp;·&nbsp; <span class="gold">© Sebby Homes · Dallas–Fort Worth</span></span>
+  </div>
+</footer>
+</body>
+</html>
